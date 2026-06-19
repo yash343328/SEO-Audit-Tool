@@ -1,75 +1,67 @@
-# SEO Audit Tool
-### Developed by Yash Jain | June 2026
+# ⚡ SEO Audit Tool
 
-A complete, production-ready Technical SEO Audit Tool built using real SEO technologies:
-**Python · Flask · BeautifulSoup4 · lxml · requests**
+> A complete, production-ready **Technical SEO Audit Dashboard** built with Python, Flask, BeautifulSoup4, and lxml — crawls any public URL and delivers a full on-page SEO analysis with a scored report.
+
+![SEO Audit Tool Preview](Preview.png)
 
 ---
 
-## 🚀 Features
+## 📌 Repository Info
 
-| Feature | Description |
+| Field | Details |
 |---|---|
-| **Full SEO Audit** | Crawl any URL and get a complete audit with an overall SEO score |
-| **Meta Tag Analyzer** | Title, description, canonical, viewport, OG tags, Twitter cards, hreflang |
-| **Heading Structure** | H1–H6 analysis with warnings for missing or duplicate H1 |
-| **Keyword Density** | TF analysis, density percentage, top word frequency |
-| **Link Audit** | Internal vs external links, nofollow detection, anchor text quality |
-| **Image SEO** | Alt text, lazy loading, dimensions check |
-| **Technical SEO** | HTTPS, HTTP status, robots.txt, XML sitemap, security headers |
-| **Structured Data** | Schema.org / JSON-LD detection |
-| **Page Speed Signals** | Load time, render-blocking scripts, Core Web Vitals hints |
-| **Keyword Analyzer Tab** | Standalone keyword density checker with bar chart |
-| **Sitemap Generator** | Generate valid XML sitemaps ready for Google Search Console |
+| **Name** | `seo-audit-tool` |
+| **Description** | A full-stack Technical SEO Audit Tool built with Python & Flask — crawls URLs, analyzes meta tags, headings, keywords, links, structured data, and page speed signals. |
+| **Topics / Tags** | `seo` `python` `flask` `beautifulsoup4` `lxml` `web-crawler` `technical-seo` `keyword-density` `sitemap-generator` `seo-audit` |
+| **Visibility** | Public |
 
 ---
 
-## 🛠️ Technologies Used
+## 🖥️ Preview
 
-- **Python 3.9+** — Core backend language
-- **Flask 3.0** — Web framework / REST API server
-- **BeautifulSoup4** — HTML parsing and DOM traversal
-- **lxml** — Fast HTML/XML parser (used as BS4 parser)
-- **requests** — HTTP client for crawling pages
-- **urllib (stdlib)** — URL parsing, robots.txt reading
-- **re (stdlib)** — Regex for keyword matching
-- **JavaScript (Vanilla)** — Frontend interactivity
-- **CSS Custom Properties** — Theming system
+### Full SEO Audit Dashboard
+![Full Audit Dashboard](Preview.png)
+
+### SEO Score & Issues Panel
+![Score Ring and Issues](Preview2.png)
+
+### Meta Tags & Heading Analysis
+![Meta Tags Analysis](Preview3.png)
+
+### Keyword Density Analyzer
+![Keyword Density Tab](Preview4.png)
+
+### XML Sitemap Generator
+![Sitemap Generator Tab](Preview5.png)
 
 ---
 
-## ⚙️ How to Run Locally
+## ✨ Features
 
-### Step 1: Make sure Python is installed
-```
-python --version   # Should be 3.9 or higher
-```
+- 🔍 **Full SEO Audit** — Crawl any public URL and get an overall SEO score (0–100) with categorized issues
+- 🏷️ **Meta Tag Analyzer** — Title, description, canonical, viewport, Open Graph, Twitter Cards, hreflang
+- 📋 **Heading Structure** — H1–H6 hierarchy check with duplicate/missing H1 warnings
+- 🔑 **Keyword Density Analyzer** — TF analysis, density %, top word frequency bar chart
+- 🔗 **Link Audit** — Internal vs external links, nofollow detection, anchor text quality check
+- 🖼️ **Image SEO** — Alt text, lazy loading, and dimension attribute validation
+- ⚙️ **Technical SEO** — HTTPS, HTTP status, robots.txt, XML sitemap, security headers check
+- 📊 **Structured Data** — Schema.org / JSON-LD detection for rich snippet eligibility
+- ⚡ **Page Speed Signals** — Real load time measurement, render-blocking script detection
+- 🗺️ **XML Sitemap Generator** — Generate Google Search Console-ready sitemaps instantly
 
-### Step 2: (Recommended) Create a virtual environment
-```bash
-python -m venv venv
+---
 
-# Windows:
-venv\Scripts\activate
+## 🛠️ Tech Stack
 
-# macOS/Linux:
-source venv/bin/activate
-```
-
-### Step 3: Install dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### Step 4: Run the Flask app
-```bash
-python app.py
-```
-
-### Step 5: Open in browser
-```
-http://127.0.0.1:5000
-```
+| Layer | Technology |
+|---|---|
+| **Backend** | Python 3.9+, Flask 3.0 |
+| **HTML Parsing** | BeautifulSoup4 + lxml |
+| **HTTP Crawling** | requests (custom User-Agent: YashSEOBot/1.0) |
+| **URL Handling** | urllib (stdlib) — URL parsing, normalization, robots.txt |
+| **Pattern Matching** | re (stdlib) — keyword density, meta tag extraction |
+| **Frontend** | Vanilla JavaScript, CSS Custom Properties |
+| **Templating** | Jinja2 (via Flask) |
 
 ---
 
@@ -77,40 +69,139 @@ http://127.0.0.1:5000
 
 ```
 seo_audit_tool/
-├── app.py                  ← Flask app (main entry point)
+├── app.py                  ← Flask app & REST API routes
 ├── requirements.txt        ← Python dependencies
 ├── modules/
 │   ├── __init__.py
-│   └── seo_analyzer.py     ← Core SEO analysis engine
+│   └── seo_analyzer.py     ← Core SEO analysis engine (500+ lines)
 ├── templates/
-│   └── index.html          ← Main dashboard (Jinja2)
+│   └── index.html          ← Dashboard UI (Jinja2)
 └── static/
     ├── css/
-    │   └── style.css       ← Dashboard styles
+    │   └── style.css       ← Dark theme, CSS variables
     └── js/
-        └── main.js         ← Frontend logic
+        └── main.js         ← Frontend logic & API calls
 ```
 
 ---
 
-## 🔍 How the Audit Works
+## 🚀 Getting Started
 
-1. **Fetch** — The tool sends an HTTP GET request using a custom User-Agent (YashSEOBot/1.0)
-2. **Parse** — BeautifulSoup + lxml parses the HTML DOM
-3. **Analyze** — Each module extracts and scores a different SEO dimension
-4. **Score** — An overall SEO score (0–100) is calculated as the average of all module scores
-5. **Report** — Results are returned as JSON and rendered in the browser
+### Prerequisites
+
+- Python 3.9 or higher
+- pip
+
+### Installation & Run
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/your-username/seo-audit-tool.git
+cd seo-audit-tool/seo_audit_tool
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run the Flask server
+python app.py
+```
+
+### Open in Browser
+
+```
+http://127.0.0.1:5000
+```
+
+> ✅ That's it — no database, no environment variables, no extra config needed.
 
 ---
 
-## 📝 Notes
+## 🔌 API Endpoints
 
-- This tool audits pages that are **publicly accessible**
-- For pages behind login or on localhost, the crawler cannot reach them
-- The load time shown is a **real network measurement** (not estimated)
-- Keyword density analysis strips stop words automatically
+| Method | Endpoint | Description |
+|---|---|---|
+| `POST` | `/api/audit` | Run full SEO audit on a URL |
+| `POST` | `/api/keyword-check` | Standalone keyword density check |
+| `POST` | `/api/generate-sitemap` | Generate XML sitemap from URL list |
+
+### Example Request
+
+```bash
+curl -X POST http://127.0.0.1:5000/api/audit \
+  -H "Content-Type: application/json" \
+  -d '{"url": "https://example.com", "keyword": "seo audit"}'
+```
+
+### Example Response (truncated)
+
+```json
+{
+  "url": "https://example.com",
+  "overall_score": 74,
+  "http_status": 200,
+  "load_time_ms": 312.5,
+  "scores": {
+    "meta_tags": 85,
+    "headings": 75,
+    "images": 100,
+    "links": 90,
+    "page_speed": 100
+  },
+  "all_issues": [
+    { "type": "warning", "msg": "No Open Graph tags found." },
+    { "type": "warning", "msg": "No Schema.org structured data found." }
+  ]
+}
+```
 
 ---
 
-*Developed by Yash Jain — MCA Graduate · SEO & Backend Developer*
-*Built for interview demonstration: June 2026*
+## 📊 How the SEO Score Works
+
+Each audit module independently scores a dimension of the page (0–100):
+
+```
+Overall Score = Average of [ Meta Tags Score + Headings Score + Images Score + Links Score + Page Speed Score ]
+```
+
+| Score Range | Grade | Meaning |
+|---|---|---|
+| 80 – 100 | 🟢 Good | Well-optimized page |
+| 50 – 79 | 🟡 Needs Work | Several issues to fix |
+| 0 – 49 | 🔴 Poor | Critical SEO problems |
+
+---
+
+## 📝 Keyword Density Guidelines
+
+The tool evaluates keyword density against industry-standard thresholds:
+
+| Density | Status |
+|---|---|
+| < 0.5% | 🟡 Low — increase keyword usage |
+| 0.5% – 2.5% | 🟢 Optimal — good balance |
+| > 2.5% | 🔴 Keyword Stuffing Risk — Google may penalize |
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you'd like to change.
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+<div align="center">
+
+**Developed with ❤️ by Yash Jain**
+
+*MCA Graduate · Python Developer · SEO Enthusiast*
+
+*June 2026*
+
+</div>
