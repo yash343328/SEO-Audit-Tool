@@ -2,11 +2,11 @@
 
 > A complete, production-ready **Technical SEO Audit Dashboard** built with Python, Flask, BeautifulSoup4, and lxml — crawls any public URL and delivers a full on-page SEO analysis with a scored report.
 
-![SEO Audit Tool Preview](images/Preview.png)
-![SEO Audit Tool Preview](images/Preview2.png)
-![SEO Audit Tool Preview](images/Preview3.png)
-![SEO Audit Tool Preview](images/Preview4.png)
-![SEO Audit Tool Preview](images/Preview5.png)
+![SEO Audit Tool Preview](Images/Preview.png)
+![SEO Audit Tool Preview](Images/Preview2.png)
+![SEO Audit Tool Preview](Images/Preview3.png)
+![SEO Audit Tool Preview](Images/Preview4.png)
+![SEO Audit Tool Preview](Images/Preview5.png)
 
 ---
 
