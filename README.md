@@ -67,7 +67,7 @@
 ```
 seo_audit_tool/
 ├── app.py                  ← Flask app & REST API routes
-├── images/
+├── Images/
 │   ├── Preview.png
 │   ├── Preview2.png
 │   ├── Preview3.png
