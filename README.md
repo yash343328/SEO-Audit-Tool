@@ -1,13 +1,6 @@
 # ⚡ SEO Audit Tool
 
 > A complete, production-ready **Technical SEO Audit Dashboard** built with Python, Flask, BeautifulSoup4, and lxml — crawls any public URL and delivers a full on-page SEO analysis with a scored report.
-
-![SEO Audit Tool Preview](Images/Preview.png)
-![SEO Audit Tool Preview](Images/Preview2.png)
-![SEO Audit Tool Preview](Images/Preview3.png)
-![SEO Audit Tool Preview](Images/Preview4.png)
-![SEO Audit Tool Preview](Images/Preview5.png)
-
 ---
 
 ## 📌 Repository Info
@@ -24,19 +17,19 @@
 ## 🖥️ Preview
 
 ### Full SEO Audit Dashboard
-![Full Audit Dashboard](Preview.png)
+![Full Audit Dashboard](Images/Preview.png)
 
 ### SEO Score & Issues Panel
-![Score Ring and Issues](Preview2.png)
+![Score Ring and Issues](Images/Preview2.png)
 
 ### Meta Tags & Heading Analysis
-![Meta Tags Analysis](Preview3.png)
+![Meta Tags Analysis](Images/Preview3.png)
 
 ### Keyword Density Analyzer
-![Keyword Density Tab](Preview4.png)
+![Keyword Density Tab](Images/Preview4.png)
 
 ### XML Sitemap Generator
-![Sitemap Generator Tab](Preview5.png)
+![Sitemap Generator Tab](Images/Preview5.png)
 
 ---
 
