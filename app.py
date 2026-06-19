@@ -2,7 +2,6 @@
 SEO Audit Tool - Flask Backend
 Developed by Yash Jain
 """
-
 import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -80,8 +79,9 @@ def keyword_check():
 
 
 if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 5000))
     print("\n" + "="*55)
     print("  SEO Audit Tool — Developed by Yash Jain")
-    print("  Running at: http://127.0.0.1:5000")
+    print(f"  Running at: http://127.0.0.1:{port}")
     print("="*55 + "\n")
-    app.run(debug=True, host="0.0.0.0", port=5000)
+    app.run(debug=False, host="0.0.0.0", port=port)
